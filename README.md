@@ -63,3 +63,5 @@ npx hardhat run scripts/deploy.js --network hardhat
 
 ---
 Author: [Rubbaite T. Hassain](https://tanvir.info.bd) ([LinkedIn](https://www.linkedin.com/in/rubbaite)) · Software Architect, Founder of [Datazo InfoTech](https://www.datazoinfotech.com.bd) · MIT License
+
+Architecture, requirements and review by Rubbaite T. Hassain; implementation AI-assisted.
